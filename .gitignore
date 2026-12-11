@@ -1,0 +1,8 @@
+db.php
+.env
+.env.*
+!.env.example
+
+test-db.php
+test_db.php
+create-admin.php
